@@ -1,0 +1,19 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/by-name/da/dataspell/version.json"
+{
+  "version": "2026.1.3",
+  "buildNumber": "261.26222.84",
+  "urls": {
+    "x86_64-linux": {
+      "url": "https://download.jetbrains.com/python/dataspell-2026.1.3.tar.gz",
+      "hash": "sha256-57ExydRnfCiYCQj61Xo/omKAIbKZFykjqDSOuEdkgGg="
+    },
+    "aarch64-linux": {
+      "url": "https://download.jetbrains.com/python/dataspell-2026.1.3-aarch64.tar.gz",
+      "hash": "sha256-bcgJWYryfh9vEf2xjemGEU15+SfZRMQxEivLh+PPoww="
+    },
+    "aarch64-darwin": {
+      "url": "https://download.jetbrains.com/python/dataspell-2026.1.3-aarch64.dmg",
+      "hash": "sha256-EFkZRmtvsdJB8QP4hn6mUrSTyNBIK7UUkn4N3m0jGtY="
+    }
+  }
+}

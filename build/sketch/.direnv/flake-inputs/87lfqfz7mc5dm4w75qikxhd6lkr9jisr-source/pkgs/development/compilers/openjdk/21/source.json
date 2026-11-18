@@ -1,0 +1,7 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/development/compilers/openjdk/21/source.json"
+{
+  "hash": "sha256-vy4Q3hr3M+imeGnlZrpjG/tHFaVRelaVy4rtDAF6Z80=",
+  "owner": "openjdk",
+  "repo": "jdk21u",
+  "rev": "refs/tags/jdk-21.0.12.1+1"
+}

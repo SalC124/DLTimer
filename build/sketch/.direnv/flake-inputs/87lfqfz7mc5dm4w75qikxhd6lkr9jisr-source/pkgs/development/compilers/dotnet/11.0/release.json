@@ -1,0 +1,12 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/development/compilers/dotnet/11.0/release.json"
+{
+  "release": "11.0.0-rc.1",
+  "channel": "11.0",
+  "tag": "v11.0.100-rc.1.26425.128",
+  "sdkVersion": "11.0.100-rc.1.26425.128",
+  "runtimeVersion": "11.0.0-rc.1.26425.128",
+  "aspNetCoreVersion": "11.0.0-rc.1.26425.128",
+  "sourceRepository": "https://github.com/dotnet/dotnet",
+  "sourceVersion": "3551975be08744f0418857c5bed8ab1545c5dd47",
+  "officialBuildId": "20260825.28"
+}

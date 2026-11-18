@@ -1,0 +1,7 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/development/compilers/openjdk/17/source.json"
+{
+  "hash": "sha256-6cO7tfgUwMeDXjGBiGkKk7lODgxAGub/phS54URUfSI=",
+  "owner": "openjdk",
+  "repo": "jdk17u",
+  "rev": "refs/tags/jdk-17.0.20.1+1"
+}

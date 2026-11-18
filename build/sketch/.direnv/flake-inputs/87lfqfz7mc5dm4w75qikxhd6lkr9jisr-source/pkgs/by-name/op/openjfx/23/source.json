@@ -1,0 +1,7 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/by-name/op/openjfx/23/source.json"
+{
+  "hash": "sha256-nJd8X+bj/jWy90GAeSdXmG23+K14iwpWBIJKZMq8UMQ=",
+  "owner": "openjdk",
+  "repo": "jfx23u",
+  "rev": "refs/tags/23.0.2+3"
+}

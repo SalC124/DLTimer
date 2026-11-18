@@ -1,0 +1,9 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/by-name/za/zammad/source.json"
+{
+  "owner": "zammad",
+  "repo": "zammad",
+  "rev": "295796a2df0b38a579846c017383835657687a22",
+  "hash": "sha256-PDrBkRi/hT7IM3Ed1WZ5seoE6EKQVIJp65wLz3bWQew=",
+  "fetchSubmodules": true
+}
+

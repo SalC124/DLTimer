@@ -1,0 +1,7 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/development/compilers/corretto/17/source.json"
+{
+  "hash": "sha256-Z8+g5jXjcWNTYU9Xvze7scu348okMauGMhSZwX1sS9w=",
+  "owner": "corretto",
+  "repo": "corretto-17",
+  "rev": "refs/tags/17.0.17.10"
+}

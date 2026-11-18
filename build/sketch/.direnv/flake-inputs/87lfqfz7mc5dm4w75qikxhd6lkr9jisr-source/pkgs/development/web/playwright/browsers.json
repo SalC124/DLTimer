@@ -1,0 +1,29 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/development/web/playwright/browsers.json"
+{
+  "comment": "This file is kept up to date via update.sh",
+  "browsers": {
+    "chromium": {
+      "revision": "1248",
+      "browserVersion": "156.0.8078.4",
+      "title": "Chrome for Testing"
+    },
+    "chromium-headless-shell": {
+      "revision": "1248",
+      "browserVersion": "156.0.8078.4",
+      "title": "Chrome Headless Shell"
+    },
+    "firefox": {
+      "revision": "1555",
+      "browserVersion": "157.0",
+      "title": "Firefox"
+    },
+    "webkit": {
+      "revision": "2370",
+      "browserVersion": "27.2",
+      "title": "WebKit"
+    },
+    "ffmpeg": {
+      "revision": "1013"
+    }
+  }
+}

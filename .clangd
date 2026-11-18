@@ -1,0 +1,9 @@
+CompileFlags:
+  Add: [-xc++, -Wno-unknown-attributes]
+
+Diagnostics:
+  Suppress:
+    - "anon_bitfield_qualifiers"
+    - "pp_file_not_found"
+    - "fatal_too_many_errors"
+    - ".*"

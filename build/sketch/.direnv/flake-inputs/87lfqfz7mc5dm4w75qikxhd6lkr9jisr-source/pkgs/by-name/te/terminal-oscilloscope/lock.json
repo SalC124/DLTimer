@@ -1,0 +1,15 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/by-name/te/terminal-oscilloscope/lock.json"
+{
+  "depends": [
+    {
+      "method": "fetchzip",
+      "packages": ["illwill"],
+      "path": "",
+      "rev": "v0.4.1",
+      "sha256": "0hiic5yjsaw6sgl1jzmfpm5g6a5ckzmd29c3pzg30glchn2g94sk",
+      "srcDir": "",
+      "subDir": "",
+      "url": "https://github.com/johnnovak/illwill/archive/v0.4.1.tar.gz"
+    }
+  ]
+}

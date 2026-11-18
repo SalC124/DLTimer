@@ -1,0 +1,19 @@
+#line 1 "/home/saltcal/Code/School/26-27/Engineering/Mean-time/DLTimer/.direnv/flake-inputs/87lfqfz7mc5dm4w75qikxhd6lkr9jisr-source/pkgs/by-name/go/goland/version.json"
+{
+  "version": "2026.2.2.1",
+  "buildNumber": "262.10315.160",
+  "urls": {
+    "x86_64-linux": {
+      "url": "https://download.jetbrains.com/go/goland-2026.2.2.1.tar.gz",
+      "hash": "sha256-ENJ699YXT798jpTQQVpFwTvlhvXbQlwQMQxE3zXxVHE="
+    },
+    "aarch64-linux": {
+      "url": "https://download.jetbrains.com/go/goland-2026.2.2.1-aarch64.tar.gz",
+      "hash": "sha256-JxQLaXRb5nOKWQ/ZrpBoDotiauahIZy+VuuqZnxYfy0="
+    },
+    "aarch64-darwin": {
+      "url": "https://download.jetbrains.com/go/goland-2026.2.2.1-aarch64.dmg",
+      "hash": "sha256-xTTNC4J1rRHtR+wZkZsDQX1x+BdYbhHb6ehOh/ToCMY="
+    }
+  }
+}

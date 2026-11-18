@@ -1,0 +1,11 @@
+{
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": [
+          "--query-driver=/home/saltcal/.arduino15/**/arm-none-eabi-*,**/arm-none-eabi-*"
+        ]
+      }
+    }
+  }
+}
