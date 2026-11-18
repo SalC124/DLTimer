@@ -1,8 +1,5 @@
 #include <Arduino.h>
 
-// Adafruit_DotStar strip(DOTSTAR_NUM, PIN_DOTSTAR_DATA, PIN_DOTSTAR_CLK,
-//                        DOTSTAR_BRG);
-
 #define SDI 13
 #define CLK 8
 #define LE  12
@@ -26,64 +23,6 @@ void setup() {
   disableSlice(Q5);
   disableSlice(Q2);
   disableSlice(Q5);
-  
-  digitalWrite(LE, HIGH);
-
-  // enableSlice(Q2);
-
-  // // digitalWrite(LE, LOW);
-
-  // // // 0
-  // // // GFEDCBA
-  // // // 
-  // // digitalWrite(SDI, HIGH);
-
-  // // // CLK's rising edge is when data is taken in
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(CLK, HIGH);
-  // // digitalWrite(CLK, LOW);
-
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(CLK, HIGH);
-  // // delay(100);
-  // // digitalWrite(CLK, LOW);
-  // // delay(100);
-
-  // // digitalWrite(SDI, LOW);
-  // // digitalWrite(LE, HIGH);
-  // // digitalWrite(LE, LOW);
-
-  // // uint16_t zero = 0b0;
-  
-  // // writeBits(zero);
-
-  // // enableSlice(Q2);
-  // // disableSlice(Q2);
-
-  // digitalWrite(LE, HIGH);
 }
 
 void loop() {
