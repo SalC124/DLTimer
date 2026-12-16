@@ -22,11 +22,15 @@ volatile int8_t remainingSecondsOnes = 3;
 volatile int8_t remainingCentosecondsTens = 0;
 volatile int8_t remainingCentosecondsOnes = 0;
 
-volatile bool timerRunning = true;
-volatile bool timerEnded = false;
-
-volatile bool blinkOn = true;
+volatile bool blinkOn = false;
 volatile uint8_t blinkCounter = 0;
+
+enum TimerState { IDLE,
+                  RUNNING,
+                  STOPPED,
+                  FINISHED };
+
+volatile TimerState state = RUNNING;
 
 
 void setup() {
@@ -65,14 +69,7 @@ void setupTimerB2() {
 }
 
 ISR(TCB2_INT_vect) {
-  timerRunning = (remainingMinutesTens
-                  + remainingMinutesOnes
-                  + remainingSecondsTens
-                  + remainingSecondsOnes
-                  + remainingCentosecondsTens
-                  + remainingCentosecondsOnes);
-
-  if (timerRunning) {
+  if (state == RUNNING) {
     if (remainingCentosecondsOnes == 0) {
       remainingCentosecondsOnes = 9;
       remainingCentosecondsTens--;
@@ -104,9 +101,17 @@ ISR(TCB2_INT_vect) {
       remainingMinutesTens = 5;
       // nothing to cascade further
     }
-  } else {
-    timerEnded = true;
 
+    if (remainingMinutesTens
+        + remainingMinutesOnes
+        + remainingSecondsTens
+        + remainingSecondsOnes
+        + remainingCentosecondsTens
+        + remainingCentosecondsOnes == 0) {
+      state = FINISHED;
+    }
+  }
+  if (state == FINISHED) {
     if (++blinkCounter >= 50) {
       blinkCounter = 0;
       blinkOn = !blinkOn;
@@ -118,6 +123,7 @@ ISR(TCB2_INT_vect) {
 }
 
 void loop() {
+  Serial.println(state);
   cli();  // do NOT get interrupted here!
   int mt = remainingMinutesTens;
   int mo = remainingMinutesOnes;
@@ -129,7 +135,7 @@ void loop() {
   int co = remainingCentosecondsOnes;
   sei();  // ok, you can interrupt me now.. :/
 
-  if (timerRunning) {
+  if (state == RUNNING) {
     displayNumbers(mt, mo, st, so);
     displaySmallNumbers(ct, co);
   } else {
